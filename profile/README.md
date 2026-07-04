@@ -1,4 +1,6 @@
-# Pleco-Xa
+<p align="center">
+  <a href="https://plecoxa.com"><img src="https://plecoxa.com/brand/banner-dark.jpg" alt="Pleco-Xa" width="640" /></a>
+</p>
 
 Pleco-Xa is a browser-native audio analysis library for JavaScript: beat tracking, spectral features, and loop detection with zero runtime dependencies. Every analysis function takes a `Float32Array` and a sample rate, returns plain data, and throws with diagnostics on failure rather than fabricating a result. It ships as 19 subpath exports with TypeScript declarations, verified against reference fixtures in CI.
 
